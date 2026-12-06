@@ -7,7 +7,7 @@ Choose the documentation that matches the version installed in your application.
 | Line | Status | PHP | Installation |
 |---|---|---|---|
 | 6.x | Current stable line; starts at 6.0.0 | 8.3+ | `composer require silviooosilva/cacheer-php:"^6.0"` |
-| 5.x | Maintenance; latest release is 5.2.0 | 8.2+ | `composer require silviooosilva/cacheer-php:"^5.2"` |
+| 5.x | Maintenance; latest release is 5.2.1 | 8.2+ | `composer require silviooosilva/cacheer-php:"^5.2.1"` |
 
 Release date for CacheerPHP 6.0.0: **October 12, 2026**.
 
